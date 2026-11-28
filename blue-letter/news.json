@@ -4,8 +4,8 @@
   "promo": false,
   "relay": "https://blue-letter-relay.blueletter.workers.dev",
   "season": {
-    "name": "halloween",
-    "until": "2026-11-01"
+    "name": "christmas",
+    "until": "2026-12-26"
   },
   "items": [
     {

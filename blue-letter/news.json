@@ -9,6 +9,37 @@
   },
   "items": [
     {
+      "id": "2026-11-28-v1.13.0",
+      "date": "2026-11-28",
+      "kind": "update",
+      "version": "1.13.0",
+      "title": "編集画面を広く使えるようになりました",
+      "body": [
+        "映像のすぐ上の段の左右にあるボタンで、左右の列を細い帯にたためるようになりました。映像とタイムラインが大きくなり、編集しやすくなります。帯の「曲」「歌詞」「案」「雰囲気」「書き出し」を押すと、その場所が開きます。",
+        "ヘッダーの「MCP」は「MCP・CLI」になりました。Claude や Codex に作ってもらう方法に加えて、ターミナルのコマンド（CLI）で Blue Letter を使う方法も載せています。"
+      ],
+      "title_en": "More room to edit",
+      "body_en": [
+        "The buttons at both ends of the bar above the picture now fold the left and right columns into slim rails, so the picture and the timeline get bigger. Tap Song, Lyrics, Takes, Mood or Export on a rail to open that place again.",
+        "“MCP” in the header is now “MCP · CLI”: besides having Claude or Codex make your video, it shows how to use Blue Letter as a terminal command (CLI)."
+      ],
+      "title_ko": "편집 화면을 넓게 쓸 수 있습니다",
+      "body_ko": [
+        "영상 바로 위 줄의 양 끝 버튼으로 왼쪽·오른쪽 열을 가는 띠로 접을 수 있게 되었습니다. 영상과 타임라인이 커져 편집하기 쉬워집니다. 띠의 곡·가사·시안·분위기·내보내기를 누르면 그 자리가 열립니다.",
+        "헤더의 'MCP'는 'MCP · CLI'가 되었습니다. Claude나 Codex에게 만들어 달라고 하는 방법에 더해, 터미널 명령(CLI)으로 Blue Letter를 쓰는 방법도 실었습니다."
+      ],
+      "title_zh-hans": "编辑画面可以更宽了",
+      "body_zh-hans": [
+        "用画面正上方那一行左右两端的按钮，可以把左右两栏收成细条。画面和时间轴会变大，编辑更方便。点细条上的“歌曲”“歌词”“方案”“氛围”“导出”即可打开对应位置。",
+        "顶部的“MCP”改名为“MCP · CLI”。除了请 Claude 或 Codex 制作，也介绍了用终端命令（CLI）使用 Blue Letter 的方法。"
+      ],
+      "title_zh-hant": "編輯畫面可以更寬了",
+      "body_zh-hant": [
+        "用畫面正上方那一行左右兩端的按鈕，可以把左右兩欄收成細條。畫面和時間軸會變大，編輯更方便。點細條上的「歌曲」「歌詞」「方案」「氛圍」「匯出」即可開啟對應位置。",
+        "頂部的「MCP」改名為「MCP · CLI」。除了請 Claude 或 Codex 製作，也介紹了用終端機指令（CLI）使用 Blue Letter 的方法。"
+      ]
+    },
+    {
       "id": "2026-09-25-guide",
       "date": "2026-09-25",
       "kind": "info",

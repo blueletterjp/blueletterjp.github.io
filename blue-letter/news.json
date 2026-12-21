@@ -1,13 +1,55 @@
 {
-  "_help": "お知らせの一覧です。新しいものを items の一番上に足してください。kind は update（アップデート）/ blueletter（Blue Letter のお知らせ）/ info（そのほか）。blueletter の headline は、画面上部の Blue Letter 欄に表示されます。image はこのリポジトリに置いた画像のパス（例: news/single.jpg）だけが使えます。 英語の画面用に title_en / body_en / headline_en / link.label_en を、韓国語は _ko、中国語は _zh-hans（簡体字）/ _zh-hant（繁体字）を足せます（なければ英語、それもなければ日本語を表示します）。 \"promo\": false にすると、画面上部の Blue Letter 欄（新曲の案内）を隠します（消すか true にすると戻ります）。 \"relay\" は「AI連携」の「インストールせずに使う」の中継の住所です（消すと、そちらは「準備中」になります）。",
-  "latest": "1.13.2",
+  "_help": "お知らせの一覧です。新しいものを items の一番上に足してください。kind は update（アップデート）/ blueletter（Blue Letter のお知らせ）/ info（そのほか）。blueletter の headline は、画面上部の Blue Letter 欄に表示されます。image はこのリポジトリに置いた画像のパス（例: news/single.jpg）だけが使えます。 英語の画面用に title_en / body_en / headline_en / link.label_en を、韓国語は _ko、中国語は _zh-hans（簡体字）/ _zh-hant（繁体字）を足せます（なければ英語、それもなければ日本語を表示します）。 \"promo\": false にすると、画面上部の Blue Letter 欄（新曲の案内）を隠します（消すか true にすると戻ります）。 \"relay\" は「AI連携」の「インストールせずに使う」の中継の住所です（消すと、そちらは「準備中」になります）。 \"seasons\" は画面の季節の飾りの予定です（上から順に、今日に当てはまる最初のものを使います。\"season\" は v1.14 より前のページ用に残しています）。",
+  "latest": "1.14.0",
   "promo": false,
   "relay": "https://blue-letter-relay.blueletter.workers.dev",
   "season": {
     "name": "christmas",
     "until": "2026-12-26"
   },
+  "seasons": [
+    {
+      "name": "christmas",
+      "until": "2026-12-26"
+    },
+    {
+      "name": "newyear",
+      "from": "2026-12-26",
+      "until": "2027-01-16"
+    }
+  ],
   "items": [
+    {
+      "id": "2026-12-21-v1.14.0",
+      "date": "2026-12-21",
+      "kind": "update",
+      "version": "1.14.0",
+      "title": "お正月 2027 のモードを追加しました",
+      "body": [
+        "2027年はひつじ年。「案」の「お正月 2027」をオンにすると、ひつじを数える眠れない夜が、曲が進むにつれて初日の出の朝に変わっていきます。柵を跳ぶひつじ、ひつじ雲、朝日、星座になる文字、夜明けの蝶など、この時期のために新しく描いた背景と動きだけで作ります。",
+        "12月26日からは、画面の飾りもクリスマスからお正月に変わります。"
+      ],
+      "title_en": "New Year 2027 mode",
+      "body_en": [
+        "2027 is the Year of the Sheep. Turn on “New Year 2027” under Takes and a sleepless night of counting sheep turns into the first sunrise as the song goes on. Sheep hopping a fence, sheep clouds, the sunrise, words that become constellations and dawn butterflies: everything is drawn new for this season.",
+        "From December 26 the page's decoration changes from Christmas to New Year."
+      ],
+      "title_ko": "새해 2027 모드를 추가했습니다",
+      "body_ko": [
+        "2027년은 양띠 해입니다. '시안'의 '새해 2027'을 켜면, 양을 세는 잠 못 드는 밤이 곡이 진행될수록 첫 해돋이의 아침으로 바뀌어 갑니다. 울타리를 뛰어넘는 양, 양떼구름, 아침 해, 별자리가 되는 글자, 새벽 나비 등 이 시기를 위해 새로 그린 배경과 움직임으로만 만듭니다.",
+        "12월 26일부터는 화면 장식도 크리스마스에서 새해로 바뀝니다."
+      ],
+      "title_zh-hans": "新增“新年 2027”模式",
+      "body_zh-hans": [
+        "2027年是羊年。打开“方案”里的“新年 2027”，数羊难眠的夜晚会随着歌曲推进，渐渐变成初升朝阳的早晨。跳过栅栏的小羊、绵羊云、朝阳、化作星座的文字、黎明的蝴蝶……全部是为这个季节新画的背景与动态。",
+        "从12月26日起，页面的装饰也会从圣诞节换成新年。"
+      ],
+      "title_zh-hant": "新增「新年 2027」模式",
+      "body_zh-hant": [
+        "2027年是羊年。開啟「方案」裡的「新年 2027」，數羊難眠的夜晚會隨著歌曲推進，漸漸變成初升朝陽的早晨。跳過柵欄的小羊、綿羊雲、朝陽、化作星座的文字、黎明的蝴蝶……全部是為這個季節新畫的背景與動態。",
+        "從12月26日起，頁面的裝飾也會從聖誕節換成新年。"
+      ]
+    },
     {
       "id": "2026-11-28-v1.13.0",
       "date": "2026-11-28",

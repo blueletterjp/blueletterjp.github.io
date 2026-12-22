@@ -1,6 +1,6 @@
 {
   "_help": "お知らせの一覧です。新しいものを items の一番上に足してください。kind は update（アップデート）/ blueletter（Blue Letter のお知らせ）/ info（そのほか）。blueletter の headline は、画面上部の Blue Letter 欄に表示されます。image はこのリポジトリに置いた画像のパス（例: news/single.jpg）だけが使えます。 英語の画面用に title_en / body_en / headline_en / link.label_en を、韓国語は _ko、中国語は _zh-hans（簡体字）/ _zh-hant（繁体字）を足せます（なければ英語、それもなければ日本語を表示します）。 \"promo\": false にすると、画面上部の Blue Letter 欄（新曲の案内）を隠します（消すか true にすると戻ります）。 \"relay\" は「AI連携」の「インストールせずに使う」の中継の住所です（消すと、そちらは「準備中」になります）。 \"seasons\" は画面の季節の飾りの予定です（上から順に、今日に当てはまる最初のものを使います。\"season\" は v1.14 より前のページ用に残しています）。",
-  "latest": "1.14.1",
+  "latest": "1.15.0",
   "promo": false,
   "relay": "https://blue-letter-relay.blueletter.workers.dev",
   "season": {
@@ -19,6 +19,42 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-22-v1.15.0",
+      "date": "2026-12-22",
+      "kind": "update",
+      "version": "1.15.0",
+      "title": "ボカロMV風と3Dリリックが増えました",
+      "body": [
+        "ボカロMV風に、Blue Letter のために新しく描いた見せ方を21種類と、配色「夜明けの水色」を足しました。翅の分かれ目、月のタグ、羽音で着地、鱗粉ポップ、ネオンが灯る、青いネオン管、翅の鱗もよう、青い門のトンネル、拍で飛び出す蝶、翅のワイプなど。",
+        "3Dリリックには、歌詞を蝶の2枚の翅に乗せて羽ばたかせる「蝶の翅に乗せて」と、奥から蝶の群れが飛んでくる背景、夜の光のヴェールの背景、夜風に揺れる動き、蝶のように舞い込む登場を足しました。",
+        "すでに保存した作品は、これまでどおりの見た目のままです。"
+      ],
+      "title_en": "More for Vocaloid MV style and 3D lyrics",
+      "body_en": [
+        "Vocaloid MV style gets 21 new looks drawn for Blue Letter and a new colour set, Dawn sky blue: where the wings part, a moon tag, landing on a wingbeat, wing-dust pop, neon lighting up, a blue neon tube, wing-scale patterns, a tunnel of blue gates, butterflies leaping on the beat, a wing wipe and more.",
+        "3D lyrics gets “on a butterfly's wings”, which carries your words on two beating wings, a background of butterflies flying out of the depth, veils of night light, a sway in the night wind and words that flutter in like butterflies.",
+        "Projects you have already saved look just as they did."
+      ],
+      "title_ko": "보카로 MV 스타일과 3D 가사가 늘었습니다",
+      "body_ko": [
+        "보카로 MV 스타일에 Blue Letter를 위해 새로 그린 연출 21가지와 배색 '새벽의 하늘색'을 더했습니다. 날개가 갈라지는 곳, 달 태그, 날갯소리로 착지, 인분 팡, 네온이 켜지다, 푸른 네온관, 날개 비늘 무늬, 푸른 문의 터널, 박자에 튀어나오는 나비, 날개 와이프 등.",
+        "3D 가사에는 가사를 나비의 두 날개에 실어 날갯짓하는 '3D 나비 날개 위에', 안쪽에서 나비 떼가 날아오는 배경, 밤빛 베일 배경, 밤바람에 흔들리는 움직임, 나비처럼 날아드는 등장을 더했습니다.",
+        "이미 저장한 작품은 지금까지와 같은 모습 그대로입니다."
+      ],
+      "title_zh-hans": "V家MV风格与3D歌词增加了",
+      "body_zh-hans": [
+        "V家MV风格新增了为 Blue Letter 新画的21种表现和配色“黎明的天蓝”：翅膀分开的地方、月亮标签、振翅落地、鳞粉迸开、霓虹亮起、蓝色霓虹灯管、翅鳞花纹、蓝色门的隧道、随拍飞出的蝴蝶、翅膀划变等。",
+        "3D歌词新增了把歌词放在蝴蝶两片翅膀上扇动的“3D 乘在蝶翼上”、从深处飞来的蝶群背景、夜光薄纱背景、随夜风摇曳的动态，以及像蝴蝶般飞入的出场。",
+        "已经保存的作品会保持原来的样子。"
+      ],
+      "title_zh-hant": "V家MV風格與3D歌詞增加了",
+      "body_zh-hant": [
+        "V家MV風格新增了為 Blue Letter 新畫的21種表現和配色「黎明的天藍」：翅膀分開的地方、月亮標籤、振翅落地、鱗粉迸開、霓虹亮起、藍色霓虹燈管、翅鱗花紋、藍色門的隧道、隨拍飛出的蝴蝶、翅膀劃變等。",
+        "3D歌詞新增了把歌詞放在蝴蝶兩片翅膀上搧動的「3D 乘在蝶翼上」、從深處飛來的蝶群背景、夜光薄紗背景、隨夜風搖曳的動態，以及像蝴蝶般飛入的出場。",
+        "已經儲存的作品會保持原來的樣子。"
+      ]
+    },
     {
       "id": "2026-12-22-v1.14.1",
       "date": "2026-12-22",

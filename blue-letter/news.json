@@ -1,6 +1,6 @@
 {
   "_help": "お知らせの一覧です。新しいものを items の一番上に足してください。kind は update（アップデート）/ blueletter（Blue Letter のお知らせ）/ info（そのほか）。blueletter の headline は、画面上部の Blue Letter 欄に表示されます。image はこのリポジトリに置いた画像のパス（例: news/single.jpg）だけが使えます。 英語の画面用に title_en / body_en / headline_en / link.label_en を、韓国語は _ko、中国語は _zh-hans（簡体字）/ _zh-hant（繁体字）を足せます（なければ英語、それもなければ日本語を表示します）。 \"promo\": false にすると、画面上部の Blue Letter 欄（新曲の案内）を隠します（消すか true にすると戻ります）。 \"relay\" は「AI連携」の「インストールせずに使う」の中継の住所です（消すと、そちらは「準備中」になります）。 \"seasons\" は画面の季節の飾りの予定です（上から順に、今日に当てはまる最初のものを使います。\"season\" は v1.14 より前のページ用に残しています）。",
-  "latest": "1.14.0",
+  "latest": "1.14.1",
   "promo": false,
   "relay": "https://blue-letter-relay.blueletter.workers.dev",
   "season": {
@@ -19,6 +19,37 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-22-v1.14.1",
+      "date": "2026-12-22",
+      "kind": "update",
+      "version": "1.14.1",
+      "title": "お正月のテーマが6つになりました",
+      "body": [
+        "「お正月 2027」に6つのテーマができました。ひつじを数える夜／ひつじ雲／初日の出／星座の夜／ポップな牧場／2027のお祝い。「新しい案を3つ出す」を押すと、3つとも違うテーマで作ります。スイッチの下のボタンで、テーマを選んで固定することもできます。",
+        "三日月のおふとん、ひつじの背中に一文字ずつ、ふわふわの泡、2027の風船、雲の海、星図、まるい窓など、部品も倍に増やしました（どれも新しく描いたものです）。"
+      ],
+      "title_en": "Six New Year themes",
+      "body_en": [
+        "“New Year 2027” now has six themes: a night of counting sheep, sheep clouds, the first sunrise, constellations, a pop pasture and celebrating 2027. “Three new takes” makes each of the three in a different theme, and the buttons under the switch let you choose and keep one.",
+        "There are twice as many parts too: a crescent bed, one letter on each sheep's back, fluffy bubbles, 2027 balloons, a sea of clouds, a star chart, a round window and more, all drawn new."
+      ],
+      "title_ko": "새해 테마가 6개가 되었습니다",
+      "body_ko": [
+        "'새해 2027'에 6개의 테마가 생겼습니다. 양을 세는 밤 / 양떼구름 / 첫 해돋이 / 별자리의 밤 / 팝한 목장 / 2027 축하. '새 시안 3개 내기'를 누르면 세 시안 모두 다른 테마로 만듭니다. 스위치 아래 버튼으로 테마를 골라 고정할 수도 있습니다.",
+        "초승달 이불, 양 등에 한 글자씩, 몽실몽실 거품, 2027 풍선, 구름바다, 별자리 지도, 동그란 창문 등 부품도 두 배로 늘렸습니다(모두 새로 그린 것입니다)."
+      ],
+      "title_zh-hans": "新年主题增加到6个",
+      "body_zh-hans": [
+        "“新年 2027”现在有6个主题：数羊的夜／绵羊云／初升朝阳／星座之夜／流行牧场／庆祝2027。点“生成3个新方案”，三个方案会是不同的主题。也可以用开关下方的按钮选定并固定一个主题。",
+        "部件也增加了一倍：新月被窝、每只小羊背一个字、软绵绵的泡泡、2027的气球、云海、星图、圆窗等，全部是新画的。"
+      ],
+      "title_zh-hant": "新年主題增加到6個",
+      "body_zh-hant": [
+        "「新年 2027」現在有6個主題：數羊的夜／綿羊雲／初升朝陽／星座之夜／流行牧場／慶祝2027。點「產生3個新方案」，三個方案會是不同的主題。也可以用開關下方的按鈕選定並固定一個主題。",
+        "元件也增加了一倍：新月被窩、每隻小羊背一個字、軟綿綿的泡泡、2027的氣球、雲海、星圖、圓窗等，全部是新畫的。"
+      ]
+    },
     {
       "id": "2026-12-21-v1.14.0",
       "date": "2026-12-21",

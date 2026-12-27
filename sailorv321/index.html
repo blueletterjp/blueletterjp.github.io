@@ -1,0 +1,40 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>C’est La Vie · AI Director</title>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png"><link rel="icon" type="image/svg+xml" sizes="any" href="butterfly.svg"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta name="description" content="AI Director C’est La Vie（@sailorv321）の映像作品と、Blue Letterの音楽。制作のご相談はXのDMへ。">
+<meta property="og:title" content="C’est La Vie · AI Director">
+<meta property="og:description" content="映像作品と、Blue Letterの音楽を楽しめるプライベートシアター。">
+<meta property="og:image" content="https://blueletterjp.github.io/sailorv321/room.png">
+<meta property="og:url" content="https://blueletterjp.github.io/sailorv321/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="room.png" media="(orientation:landscape)"><link rel="stylesheet" href="app.min.css">
+<body class="intro film">
+<div id="set">
+<picture><source media="(orientation:portrait)" srcset="night.png"><img id="room" src="room.png" alt="東京の夜景を望む上映室"></picture><canvas id="weather" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"></canvas>
+<div id="projection">
+<video id="feature" muted playsinline preload="auto"><source src="portrait.mp4" media="(orientation:portrait)"><source src="intro.mp4"></video>
+<button id="poster" data-do="reach" aria-label="とどけ！ 縦版を上映"><span class="reachtxt">とどけ！</span><span class="play"></span><span class="movieinfo">REACH!　 /　 01:16</span></button><div id="xscreen"></div>
+
+
+</div>
+<button id="deck" data-do="music" aria-label="BGMの再生と停止"></button>
+<button id="lamp" data-do="light" aria-label="照明を切り替える"></button>
+</div>
+<audio loop preload="auto" src="theme.m4a"></audio>
+<header><button class="brand" data-do="home">C’est <i>La Vie</i><small>AI DIRECTOR</small></button>
+<nav><button data-do="cinema">Films</button><a href="https://lit.link/blueletter" target="_blank" rel="noopener">Blue Letter</a><button data-do="about">Profile</button><button data-do="partners">Partners</button><button data-do="awards">Awards</button></nav>
+<button id="menu" data-do="menu">Menu</button><button data-do="dm" class="contact">制作のご相談</button></header>
+<div id="credit"><span>AI DIRECTOR</span>C’est <i>La Vie</i></div>
+<button id="skip">SKIP INTRO</button>
+<footer>
+<div id="now"><small id="kind">FEATURED FILM</small><div id="name">とどけ！ <i>Reach!</i></div></div>
+<div class="controls"><button id="actual" data-do="cinema">作品一覧</button><button id="zoom">拡大</button></div>
+<button id="record" data-do="music"><span class="disc"></span><span><small>BLUE LETTER</small><span id="recordname">BGMを再生</span></span></button>
+<button class="profile" data-do="about">Profile</button><button class="profile" data-do="awards">Awards</button></footer>
+
+<section id="stage" hidden aria-label="とどけ！ 縦版">
+<div id="frame"><video id="cut" preload="none" poster="tipoff.jpg" playsinline src="reach-vertical.mp4"></video><canvas id="sparks"></canvas><div id="signal"></div><div id="hint">指で光を描く</div></div>
+<div class="topline"><i>Reach!</i><button id="exitfilm" aria-label="上映を閉じる">×</button></div>
+<div id="transport"><button id="run" aria-label="一時停止">Ⅱ</button><input id="seek" type="range" min="0" max="1000" value="0" aria-label="再生位置"><time>0:00</time><button id="fx">光 ON</button></div>
+</section>
+<dialog><button id="close" aria-label="閉じる">×</button><main></main></dialog>
+<script src="app.min.js"></script></body></html>

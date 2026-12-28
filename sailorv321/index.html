@@ -6,22 +6,24 @@
 <meta property="og:image" content="https://blueletterjp.github.io/sailorv321/room.png">
 <meta property="og:url" content="https://blueletterjp.github.io/sailorv321/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="image" href="room.png" media="(orientation:landscape)"><link rel="stylesheet" href="app.min.css?v=awards1">
+<link rel="preload" as="image" href="room.png" media="(orientation:landscape)"><link rel="stylesheet" href="app.min.css?v=rooms1">
 <body class="intro film">
 <div id="set">
 <picture><source media="(orientation:portrait)" srcset="night.png"><img id="room" src="room.png" alt="東京の夜景を望む上映室"></picture><canvas id="weather" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"></canvas>
 <div id="projection">
 <video id="feature" muted playsinline preload="auto"><source src="portrait.mp4" media="(orientation:portrait)"><source src="intro.mp4"></video>
-<button id="poster" data-do="reach" aria-label="とどけ！ 縦版を上映"><span class="reachtxt">とどけ！</span><span class="play"></span><span class="movieinfo">REACH!　 /　 01:16</span></button><div id="xscreen"></div>
+<button id="poster" data-do="reach" aria-label="とどけ！ 縦版を上映"><span class="reachtxt">とどけ！</span><span class="play"></span><span class="movieinfo">REACH!　 /　 01:16</span></button><video id="reel" muted loop playsinline preload="auto" poster="feature.jpg" src="screen.mp4"></video><button id="listenFilm" aria-label="とどけ！ を音声付きで最初から観る" data-do="soundFilm">音声付きで観る</button>
 
 
 </div>
-<button id="deck" data-do="music" aria-label="BGMの再生と停止"></button>
+<button id="deck" class="portal" data-do="blue" aria-label="Blue Letter 音楽室"><span></span><b>Blue Letter</b></button>
+<button id="doll" class="portal" data-do="cinema" aria-label="せらの作品一覧"><img alt="" src="sera.png"><b>Films</b></button>
+<button id="cabinet" class="portal" data-do="awards" aria-label="トロフィー展示室"><span class="prize p0"></span><span class="prize p1"></span><span class="prize p2"></span><b>Awards</b></button>
 <button id="lamp" data-do="light" aria-label="照明を切り替える"></button>
 </div>
 <audio loop preload="auto" src="theme.m4a"></audio>
 <header><button class="brand" data-do="home">C’est <i>La Vie</i><small>AI DIRECTOR</small></button>
-<nav><button data-do="cinema">Films</button><a href="https://lit.link/blueletter" target="_blank" rel="noopener">Blue Letter</a><button data-do="about">Profile</button><button data-do="partners">Partners</button><button data-do="awards">Awards</button></nav>
+<nav><button data-do="cinema">Films</button><button data-do="blue">Blue Letter</button><button data-do="about">Profile</button><button data-do="partners">Partners</button><button data-do="awards">Awards</button></nav>
 <button id="menu" data-do="menu">Menu</button><button data-do="dm" class="contact">制作のご相談</button></header>
 <div id="credit"><span>AI DIRECTOR</span>C’est <i>La Vie</i></div>
 <button id="skip">SKIP INTRO</button>
@@ -37,4 +39,4 @@
 <div id="transport"><button id="run" aria-label="一時停止">Ⅱ</button><input id="seek" type="range" min="0" max="1000" value="0" aria-label="再生位置"><time>0:00</time><button id="fx">光 ON</button></div>
 </section>
 <dialog><button id="close" aria-label="閉じる">×</button><main></main></dialog>
-<script src="app.min.js?v=awards1"></script></body></html>
+<script src="app.min.js?v=rooms1"></script></body></html>

@@ -6,13 +6,16 @@
 <meta property="og:image" content="https://blueletterjp.github.io/sailorv321/room.png">
 <meta property="og:url" content="https://blueletterjp.github.io/sailorv321/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="image" href="room.png" media="(orientation:landscape)"><link rel="stylesheet" href="app.min.css?v=posts7">
+<link rel="preload" as="image" href="room.png" media="(orientation:landscape)"><link rel="stylesheet" href="app.min.css?v=play8">
 <link rel="preload" as="image" href="letter-night.png">
 <body class="intro film">
 <div id="lens"><div id="camera"><div id="front"><div id="set">
 <picture><source media="(orientation:portrait)" srcset="night.png"><img id="room" src="room.png" alt="東京の夜景を望む上映室"></picture><canvas id="weather" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"></canvas>
 <div id="projection">
-<button id="watchReach" data-do="soundFilm" aria-label="とどけ！ 本人のX投稿を表示"><span>とどけ！　｜　Xで観る</span></button>
+<video controlslist="nodownload" id="feature" muted playsinline preload="auto"><source src="portrait.mp4" media="(orientation:portrait)"><source src="intro.mp4"></video>
+<button id="poster" data-do="reach" aria-label="とどけ！ 縦版を上映"><span class="reachtxt">とどけ！</span><span class="play"></span><span class="movieinfo">REACH!　 /　 01:16</span></button><video controlslist="nodownload" id="reel" muted loop playsinline preload="auto" poster="feature.jpg" src="screen.mp4"></video><button id="listenFilm" aria-label="とどけ！ を音声付きで最初から観る" data-do="soundFilm">音声付きで観る</button>
+
+
 </div>
 <button id="deck" class="portal" data-do="blue" aria-label="Blue Letter 音楽室"><span></span><b>Blue Letter</b></button>
 <button class="portal passage" id="filmDoor" data-do="cinema"><b>Films</b></button>
@@ -36,5 +39,10 @@
 <button id="record" data-do="music"><span class="disc"></span><span><small>BLUE LETTER</small><span id="recordname">BGMを再生</span></span></button>
 <button class="profile" data-do="about">Profile</button><button class="profile" data-do="awards">Awards</button></footer>
 
+<section id="stage" hidden aria-label="とどけ！ 縦版">
+<div id="frame"><video controlslist="nodownload" id="cut" preload="none" poster="tipoff.jpg" playsinline src="reach-vertical.mp4"></video><canvas id="sparks"></canvas><div id="signal"></div><div id="hint">指で光を描く</div></div>
+<div class="topline"><i>Reach!</i><button id="exitfilm" aria-label="上映を閉じる">×</button></div>
+<div id="transport"><button id="run" aria-label="一時停止">Ⅱ</button><input id="seek" type="range" min="0" max="1000" value="0" aria-label="再生位置"><time>0:00</time><button id="fx">光 ON</button></div>
+</section>
 <dialog><button id="close" aria-label="閉じる">×</button><main></main></dialog>
-<script src="app.min.js?v=posts7"></script></body></html>
+<script src="app.min.js?v=play8"></script></body></html>

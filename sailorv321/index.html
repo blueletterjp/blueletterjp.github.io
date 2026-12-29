@@ -6,7 +6,7 @@
 <meta property="og:image" content="https://blueletterjp.github.io/sailorv321/room.png">
 <meta property="og:url" content="https://blueletterjp.github.io/sailorv321/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="image" href="room.png" media="(orientation:landscape)"><link rel="stylesheet" href="app.min.css?v=rooms1">
+<link rel="preload" as="image" href="room.png" media="(orientation:landscape)"><link rel="stylesheet" href="app.min.css?v=vault2">
 <body class="intro film">
 <div id="set">
 <picture><source media="(orientation:portrait)" srcset="night.png"><img id="room" src="room.png" alt="東京の夜景を望む上映室"></picture><canvas id="weather" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"></canvas>
@@ -17,8 +17,8 @@
 
 </div>
 <button id="deck" class="portal" data-do="blue" aria-label="Blue Letter 音楽室"><span></span><b>Blue Letter</b></button>
-<button id="doll" class="portal" data-do="cinema" aria-label="せらの作品一覧"><img alt="" src="sera.png"><b>Films</b></button>
-<button id="cabinet" class="portal" data-do="awards" aria-label="トロフィー展示室"><span class="prize p0"></span><span class="prize p1"></span><span class="prize p2"></span><b>Awards</b></button>
+<button class="portal passage" id="filmDoor" data-do="cinema"><b>Films</b></button>
+<button class="portal passage" id="awardDoor" data-do="awards"><b>Awards</b></button>
 <button id="lamp" data-do="light" aria-label="照明を切り替える"></button>
 </div>
 <audio loop preload="auto" src="theme.m4a"></audio>
@@ -29,7 +29,7 @@
 <button id="skip">SKIP INTRO</button>
 <footer>
 <div id="now"><small id="kind">FEATURED FILM</small><div id="name">とどけ！ <i>Reach!</i></div></div>
-<div class="controls"><button id="actual" data-do="cinema">作品一覧</button><button id="zoom">拡大</button></div>
+<div class="controls"><button id="actual" data-do="cinema">作品保管室</button><button id="zoom">拡大</button></div>
 <button id="record" data-do="music"><span class="disc"></span><span><small>BLUE LETTER</small><span id="recordname">BGMを再生</span></span></button>
 <button class="profile" data-do="about">Profile</button><button class="profile" data-do="awards">Awards</button></footer>
 
@@ -38,5 +38,5 @@
 <div class="topline"><i>Reach!</i><button id="exitfilm" aria-label="上映を閉じる">×</button></div>
 <div id="transport"><button id="run" aria-label="一時停止">Ⅱ</button><input id="seek" type="range" min="0" max="1000" value="0" aria-label="再生位置"><time>0:00</time><button id="fx">光 ON</button></div>
 </section>
-<dialog><button id="close" aria-label="閉じる">×</button><main></main></dialog>
-<script src="app.min.js?v=rooms1"></script></body></html>
+<section id="vault" hidden aria-label="展示室"></section><dialog><button id="close" aria-label="閉じる">×</button><main></main></dialog>
+<script src="app.min.js?v=vault2"></script></body></html>
